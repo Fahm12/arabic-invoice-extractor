@@ -1,0 +1,53 @@
+{
+  "files": 6,
+  "fields": {
+    "invoice_number": {
+      "correct": 6,
+      "total": 6
+    },
+    "issue_date": {
+      "correct": 6,
+      "total": 6
+    },
+    "vendor_tax_id": {
+      "correct": 6,
+      "total": 6
+    },
+    "customer_tax_id": {
+      "correct": 6,
+      "total": 6
+    },
+    "currency": {
+      "correct": 6,
+      "total": 6
+    },
+    "subtotal": {
+      "correct": 6,
+      "total": 6
+    },
+    "tax_amount": {
+      "correct": 6,
+      "total": 6
+    },
+    "total": {
+      "correct": 6,
+      "total": 6
+    },
+    "vendor_name": {
+      "correct": 6,
+      "total": 6
+    },
+    "customer_name": {
+      "correct": 6,
+      "total": 6
+    }
+  },
+  "items": {
+    "matched": 13,
+    "expected": 13
+  },
+  "review": {
+    "correct": 6,
+    "total": 6
+  }
+}

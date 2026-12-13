@@ -1,0 +1,182 @@
+[
+  {
+    "file": "invoice_001.pdf",
+    "invoice_number": "INV-2026-0451",
+    "issue_date": "2026-11-03",
+    "vendor_name": "شركة النيل للتقنية",
+    "vendor_tax_id": "512345678",
+    "customer_name": "شركة الدلتا للتجارة",
+    "customer_tax_id": "987654321",
+    "currency": "EGP",
+    "subtotal": "91250.00",
+    "tax_amount": "12775.00",
+    "total": "104025.00",
+    "line_items": [
+      {
+        "description": "لابتوب نيل بوك برو 14",
+        "quantity": "2",
+        "unit_price": "32500.00",
+        "line_total": "65000.00"
+      },
+      {
+        "description": "شاشة نيل فيو 27",
+        "quantity": "3",
+        "unit_price": "8750.00",
+        "line_total": "26250.00"
+      }
+    ],
+    "expects_review": false,
+    "expects_warning": false
+  },
+  {
+    "file": "invoice_002.pdf",
+    "invoice_number": "AM-2026-118",
+    "issue_date": "2026-11-09",
+    "vendor_name": "مؤسسة الأمل للتوريدات",
+    "vendor_tax_id": "478112306",
+    "customer_name": "شركة النيل للتقنية",
+    "customer_tax_id": "512345678",
+    "currency": "EGP",
+    "subtotal": "12190.00",
+    "tax_amount": "1706.60",
+    "total": "13896.60",
+    "line_items": [
+      {
+        "description": "ورق تصوير A4 رزمة 500",
+        "quantity": "40",
+        "unit_price": "145.00",
+        "line_total": "5800.00"
+      },
+      {
+        "description": "حبر طابعة أسود",
+        "quantity": "6",
+        "unit_price": "890.00",
+        "line_total": "5340.00"
+      },
+      {
+        "description": "دباسة مكتب",
+        "quantity": "10",
+        "unit_price": "75.00",
+        "line_total": "750.00"
+      },
+      {
+        "description": "أظرف بريد كبيرة",
+        "quantity": "25",
+        "unit_price": "12.00",
+        "line_total": "300.00"
+      }
+    ],
+    "expects_review": false,
+    "expects_warning": false
+  },
+  {
+    "file": "invoice_003.pdf",
+    "invoice_number": "NUR-8891",
+    "issue_date": "2026-10-27",
+    "vendor_name": "النور للخدمات السحابية",
+    "vendor_tax_id": "302998741",
+    "customer_name": "شركة النيل للتقنية",
+    "customer_tax_id": "512345678",
+    "currency": "USD",
+    "subtotal": "1740.00",
+    "tax_amount": "243.60",
+    "total": "1983.60",
+    "line_items": [
+      {
+        "description": "اشتراك استضافة سنوي",
+        "quantity": "1",
+        "unit_price": "1200.00",
+        "line_total": "1200.00"
+      },
+      {
+        "description": "نسخ احتياطي شهري",
+        "quantity": "12",
+        "unit_price": "45.00",
+        "line_total": "540.00"
+      }
+    ],
+    "expects_review": false,
+    "expects_warning": false
+  },
+  {
+    "file": "invoice_004_bad_total.pdf",
+    "invoice_number": "SF-2026-77",
+    "issue_date": "2026-11-15",
+    "vendor_name": "الصفا للأجهزة المكتبية",
+    "vendor_tax_id": "265003114",
+    "customer_name": "شركة النيل للتقنية",
+    "customer_tax_id": "512345678",
+    "currency": "EGP",
+    "subtotal": "10200.00",
+    "tax_amount": "1428.00",
+    "total": "11200.00",
+    "line_items": [
+      {
+        "description": "ماكينة تغليف",
+        "quantity": "1",
+        "unit_price": "9500.00",
+        "line_total": "9500.00"
+      },
+      {
+        "description": "أكياس تغليف",
+        "quantity": "20",
+        "unit_price": "35.00",
+        "line_total": "700.00"
+      }
+    ],
+    "expects_review": true,
+    "expects_warning": false
+  },
+  {
+    "file": "invoice_005_bad_line.pdf",
+    "invoice_number": "SH-2026-3302",
+    "issue_date": "2026-11-21",
+    "vendor_name": "الشرق للتوزيع",
+    "vendor_tax_id": "199443027",
+    "customer_name": "شركة النيل للتقنية",
+    "customer_tax_id": "512345678",
+    "currency": "EGP",
+    "subtotal": "2440.00",
+    "tax_amount": "341.60",
+    "total": "2781.60",
+    "line_items": [
+      {
+        "description": "كرتون تغليف كبير",
+        "quantity": "15",
+        "unit_price": "120.00",
+        "line_total": "1900.00"
+      },
+      {
+        "description": "شريط لاصق",
+        "quantity": "30",
+        "unit_price": "18.00",
+        "line_total": "540.00"
+      }
+    ],
+    "expects_review": true,
+    "expects_warning": false
+  },
+  {
+    "file": "invoice_006_no_trn.pdf",
+    "invoice_number": "MK-5540",
+    "issue_date": "2026-11-25",
+    "vendor_name": "مكتبة المعرفة",
+    "vendor_tax_id": null,
+    "customer_name": "شركة النيل للتقنية",
+    "customer_tax_id": "512345678",
+    "currency": "EGP",
+    "subtotal": "2640.00",
+    "tax_amount": "369.60",
+    "total": "3009.60",
+    "line_items": [
+      {
+        "description": "كتب تدريب فريق المحاسبة",
+        "quantity": "12",
+        "unit_price": "220.00",
+        "line_total": "2640.00"
+      }
+    ],
+    "expects_review": false,
+    "expects_warning": true
+  }
+]
